@@ -1,4 +1,4 @@
-FROM php:8.6.0-fpm-alpine
+FROM php:8.6.1-fpm-alpine
 
 RUN curl -sSLf \
         -o /usr/local/bin/install-php-extensions \
